@@ -1,0 +1,5 @@
+{
+  "name": "Movie Master",
+  "description": "A modern, full-featured movie streaming web application designed to emulate the experience of top streaming services like Netflix. It features a sleek dark theme, user authentication simulation, categorized movie browsing, a personal 'My List' feature, and an integrated video player.",
+  "requestFramePermissions": []
+}
